@@ -1,0 +1,29 @@
+{
+  "playlists": [
+    {
+      "id": "discover-weekly",
+      "name": "Discover Weekly",
+      "description": "Your weekly mixtape of fresh vibes and chill beats.",
+      "song_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "coding-focus",
+      "name": "Coding Focus",
+      "description": "Clean instrumentals to keep you in the zone.",
+      "song_ids": [
+        4,
+        5,
+        6,
+        8
+      ]
+    }
+  ],
+  "liked_songs": [
+    1
+  ]
+}
